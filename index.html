@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<canvas id="confetti"></canvas>
+<div id="rain"></div>
+
+<!-- SCENES -->
+<div id="loading" class="scene center">
+    <h2 id="loadingText"></h2>
+</div>
+
+<div id="intro" class="scene center hidden">
+    <h2 id="text1" class="glitch"></h2>
+    <button id="readyBtn" class="pulse">READY?</button>
+</div>
+
+<div id="birthday" class="scene center hidden">
+
+    <h1 class="glow birthday-title">
+🎉 HAPPY BIRTHDAY BUNN 🎉
+</h1>
+    <button id="giftBtn">
+        click to get ur gift
+    </button>
+
+</div>
+
+<div id="gift" class="scene center hidden">
+    <div id="box" class="gift">🎁</div>
+</div>
+
+<div id="bleh" class="scene center hidden">
+    <h1>BLEHHHH 😝</h1>
+    <h3 id="t1"></h3>
+    <h3 id="t2"></h3>
+    <button id="wishBtn" class="hidden">
+        click to get more wishes
+    </button>
+</div>
+
+<div id="wish" class="scene center hidden">
+    <div class="layout">
+        <div>
+            <p id="wishText"></p>
+            
+        </div>
+
+        <img src="cath.png">
+    </div>
+</div>
+
+<audio id="music" src="bmusic.mp3"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>

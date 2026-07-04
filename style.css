@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+    font-family: 'Press Start 2P', cursive;
+    background: #f5e6d3;
+    color: #6b4f3a;
+    overflow: hidden;
+}
+
+/* SCENES */
+.scene {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    animation: fade 0.8s ease;
+}
+
+.hidden { display: none; }
+
+@keyframes fade {
+    from { opacity: 0; transform: scale(0.98); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* BUTTON */
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #6b4f3a;
+    color: #f5e6d3;
+    border: none;
+    cursor: pointer;
+}
+
+/* PULSE BUTTON */
+.pulse {
+    animation: pulse 1s infinite;
+}
+@keyframes pulse {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+/* GLITCH TEXT */
+.glitch {
+    animation: glitch 1.5s infinite;
+}
+@keyframes glitch {
+    0%,100% { transform: translate(0); }
+    25% { transform: translate(-2px,2px); }
+    50% { transform: translate(2px,-2px); }
+    75% { transform: translate(-1px,1px); }
+}
+
+/* GLOW */
+.glow {
+    text-shadow: 0 0 10px rgba(107,79,58,0.5);
+}
+
+/* GIFT */
+.gift {
+    font-size: 90px;
+    cursor: pointer;
+    filter: drop-shadow(0 10px 15px rgba(0,0,0,.2));
+    animation: float 2s infinite ease-in-out;
+    transition: .3s;
+}
+
+.gift:hover {
+    transform: scale(1.1);
+}
+@keyframes float {
+    50% { transform: translateY(-10px); }
+}
+
+/* LAYOUT */
+.layout {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+/* IMAGE */
+img {
+    width: 180px;
+    animation: float 3s infinite ease-in-out;
+}
+
+/* CONFETTI */
+#confetti {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* EMOJI RAIN */
+#rain {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+.emoji {
+    position: absolute;
+    animation: fall 3s linear;
+}
+@keyframes fall {
+    to { transform: translateY(110vh); opacity: 0; }
+}
+.typewriter {
+    border-right: 3px solid #6b4f3a;
+}
+
+.fade-in {
+    animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+
+.gift-open {
+    animation: giftOpen 0.8s ease forwards;
+}
+
+@keyframes giftOpen {
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.3) rotate(-8deg);
+    }
+    100%{
+        transform:scale(0);
+        opacity:0;
+    }
+}
+#wishBtn{
+    opacity:0;
+}
+
+#wishBtn.fade-in{
+    animation: fadeButton 1.5s forwards;
+}
+
+@keyframes fadeButton{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+.birthday-title{
+    animation: popIn 1s ease;
+}
+
+@keyframes popIn{
+    from{
+        transform:scale(.5);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
